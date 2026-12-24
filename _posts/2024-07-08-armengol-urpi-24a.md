@@ -29,7 +29,7 @@ bibtex_author: Armengol Urp\'{\i}, N\'{u}ria and Bagatella, Marco and Vlastelica
   Marin and Martius, Georg
 author:
 - given: Núria
-  family: Armengol Urpı́
+  family: Armengol Urpí
 - given: Marco
   family: Bagatella
 - given: Marin

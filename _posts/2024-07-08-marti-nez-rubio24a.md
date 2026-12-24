@@ -29,7 +29,7 @@ cycles: false
 bibtex_author: Mart\'{\i}nez-Rubio, David and Roux, Christophe and Pokutta, Sebastian
 author:
 - given: David
-  family: Martı́nez-Rubio
+  family: Martínez-Rubio
 - given: Christophe
   family: Roux
 - given: Sebastian
